@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Exact Design</title>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+
+    <style>
+        body{
+            background-color:#f5f5f5;
+        }
+
+        .container{
+            background:white;
+            padding:20px;
+            border-radius:5px;
+        }
+
+        /* Table Header Color */
+        .table-danger{
+            background-color:#e6c1c3 !important;
+        }
+
+        /* Table Body Color */
+        .table-warning{
+            background-color:#e8dcb5 !important;
+        }
+
+        /* Border Style */
+        .table-bordered td, .table-bordered th{
+            border:1px solid #d6cba0 !important;
+        }
+
+        /* Alert Width & Center */
+        .custom-alert{
+            width:50%;
+            margin:auto;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container mt-4">
+
+    <!-- TABLE -->
+    <table class="table table-bordered table-striped">
+        <thead class="table-danger">
+            <tr>
+                <th>Name</th>
+                <th>Email</th>
+                <th>City</th>
+            </tr>
+        </thead>
+
+        <tbody class="table-warning">
+            <tr>
+                <td>Sayan</td>
+                <td>sayan@gmail.com</td>
+                <td>Kolkata</td>
+            </tr>
+
+            <tr>
+                <td>Riya</td>
+                <td>riya@gmail.com</td>
+                <td>Bangalore</td>
+            </tr>
+
+            <tr>
+                <td>Piyush</td>
+                <td>piyush@gmail.com</td>
+                <td>Delhi</td>
+            </tr>
+
+            <tr>
+                <td>Ritam</td>
+                <td>ritam@gmail.com</td>
+                <td>Mumbai</td>
+            </tr>
+
+            <tr>
+                <td>Priti</td>
+                <td>priti@gmail.com</td>
+                <td>Hydrabad</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <!-- ALERTS -->
+    <div class="alert alert-success custom-alert mt-4">
+        <strong>Success!</strong> This message box indicate a successful or positive information
+    </div>
+
+    <div class="alert alert-danger custom-alert mt-2">
+        <strong>Failure!</strong> This message box indicate a unsuccessful or negative information
+    </div>
+
+</div>
+
+<!-- JS -->
+<script src="js/popper.min.js"></script>
+<script src="js/bootstrap.min.js"></script>
+
+</body>
+</html>
